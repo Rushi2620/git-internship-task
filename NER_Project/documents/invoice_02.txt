@@ -1,0 +1,11 @@
+INVOICE
+
+Customer Name: Sneha Deshmukh
+
+Supplier: CloudWorks India Pvt. Ltd.
+
+Invoice Date: 24 August 2026.
+
+The invoice amount is INR 72,500.
+
+Payment is due by 31 August 2026.
